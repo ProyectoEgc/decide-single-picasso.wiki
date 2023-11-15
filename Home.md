@@ -1,4 +1,4 @@
-#¡Bienvenido a la Wiki de Decide Single Picasso en GitHub!
+# ¡Bienvenido a la Wiki de Decide Single Picasso en GitHub!
 
 Estamos emocionados de tenerte aquí, y esta wiki será tu guía completa para entender y participar en nuestro proyecto. Aquí encontrarás información detallada sobre cómo llevamos a cabo la gestión de cambios, la resolución de incidencias, la administración de commits, la presentación de pull requests y la gestión de conflictos.
 
