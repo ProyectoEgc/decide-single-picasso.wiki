@@ -17,5 +17,5 @@ Navegar por la wiki es sencillo: cada sección se ha organizado de manera clara 
 ¡Gracias por formar parte de Decide Single Picasso!
 
 ## Enlaces de interés:
-* [https://github.com/ProyectoEgc/decide-single-picasso](Repositorio de código del proyecto)
+* [Repositorio de código del proyecto](https://github.com/ProyectoEgc/decide-single-picasso)
 * [Sistema desplegado](https://decide-picasso-web.onrender.com)
