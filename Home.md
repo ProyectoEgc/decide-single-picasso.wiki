@@ -10,7 +10,7 @@ Navegar por la wiki es sencillo: cada sección se ha organizado de manera clara 
 4. Gestión de Conflictos
 5. Gestión de Incidencias
 6. Política Pull Requests
-7. Diario del equipo
+7. Diario del Equipo
 
 ¡Explora, aprende y participa! La Wiki está diseñada para ser una herramienta útil para todos, desde principiantes hasta contribuyentes experimentados. Siempre estamos abiertos a sugerencias y mejoras, así que no dudes en participar y hacer crecer nuestro proyecto juntos.
 
